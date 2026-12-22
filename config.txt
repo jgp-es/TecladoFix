@@ -1,0 +1,5 @@
+﻿enabled=True
+triple=True
+autocorrect=True
+missing=rtfgvb
+map=3:4,6:5,e:r,y:t,d:f,h:g,c:v,n:b
