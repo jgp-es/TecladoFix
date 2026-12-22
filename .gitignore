@@ -1,0 +1,9 @@
+# Datos personales de escritura / aprendizaje local
+user_freq.txt
+palabras_ignorar.txt
+
+# Archivos temporales y de compilación
+*.log
+*.tmp
+bin/
+obj/
